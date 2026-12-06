@@ -85,8 +85,8 @@ adfs:
     #   type: adblock
     #   dialect: core
 
-    - name: HaGeZi Pro++ Mini
-      path: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.mini.txt
+    - name: HaGeZi Pro Mini
+      path: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt 
       type: adblock
       dialect: adguard
 
